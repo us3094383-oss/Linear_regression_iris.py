@@ -8,4 +8,4 @@ Train/test split
 LinearRegression model training
 Predictions on test data
 Evaluation with R² score and Mean Squared Error
-Visualization of predicted vs actual values
+
